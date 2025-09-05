@@ -1,0 +1,96 @@
+{
+    "configurations": [
+        {
+            "type": "command",
+            "name": "make",
+            "program": "make",
+            "args": [
+                "all"
+            ],
+            "dependsOn": [
+                "clean"
+            ],
+        },
+        {
+            "type": "command",
+            "name": "clean",
+            "program": "make",
+            "args": [
+                "clean"
+            ],
+        },
+        {
+            "type": "command",
+            "name": "unpack",
+            "program": "make",
+            "args": [
+                "unpack"
+            ],
+            "dependsOn": [
+                "clean"
+            ],
+        },
+        {
+            "type": "command",
+            "name": "doc",
+            "program": "make",
+            "args": [
+                "doc"
+            ],
+            "dependsOn": [
+                "clean",
+                "unpack"
+            ],
+        },
+        {
+            "type": "command",
+            "name": "template",
+            "program": "make",
+            "args": [
+                "template"
+            ],
+            "dependsOn": [
+                "clean",
+                "unpack"
+            ],
+        },
+        {
+            "type": "command",
+            "name": "guide",
+            "program": "make",
+            "args": [
+                "longtemplate"
+            ],
+            "dependsOn": [
+                "clean",
+                "unpack"
+            ],
+        },
+        {
+            "name": "tag",
+            "type": "command",
+            "program": "make",
+            "args": [
+                "tag"
+            ],
+            "dependsOn": [
+                "doc",
+                "unpack"
+            ],
+        },
+        {
+            "name": "ctan",
+            "type": "command",
+            "program": "make",
+            "args": [
+                "ctan"
+            ],
+            "dependsOn": [
+                "clean",
+                "unpack",
+                "doc",
+                "tag"
+            ],
+        }
+    ]
+}

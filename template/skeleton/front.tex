@@ -1,0 +1,35 @@
+\copyrightpage{}
+
+\glsa
+
+%\begin{landacknowledgements}
+%\input{front/landacknowledgement}
+%\end{landacknowledgements}
+
+\begin{abstract}
+    \input{front/abstract}
+\end{abstract}
+
+\begin{layabstract}{...}% Replace the ... with the list of keywords
+    \input{front/layabstract}
+\end{layabstract}
+
+% The optional preface, dedication, and acknowledgements environments are included similar to the abstract environment
+
+\begin{dedication}
+\input{front/dedication}
+\end{dedication}
+
+\begin{acknowledgements}
+\input{front/acknowledgements}
+\end{acknowledgements}
+
+% Commands for the required lists
+\tableofcontents
+\ifdraft{\listofchanges}\fi
+\listoftables % Include only if there are tables in the thesis
+\listoffigures				% Include only if there are figures in the thesis
+
+%\input{front/CustomList} %% example of a custom list format for the TOC
+
+\endinput

@@ -1,0 +1,31 @@
+\documentclass[apa, multiappendices, citestyle=apa, 12pt]{maine-thesis}  % Default options 12pt and final copy
+% Use the draft option for faster compiling.
+%% Default font is Garamond 12 pt (using EB Garamond). Approved list
+
+%% ADD PACKAGES HERE AS NEEDED
+\usepackage[english]{babel} %for dummy text generation
+\usepackage{blindtext} %for dummy text generation
+
+\addbibresource{references.bib}
+
+\input{skeleton/metadata}
+
+% Begin the document.
+\begin{document}
+
+\preliminary
+% Note that the title page does not display in draft mode. The document will start at copyright.
+\maketitle
+
+\input{skeleton/front}
+
+\mainmatter
+\input{skeleton/chapters}
+
+\references				% Inserts and formats the reference section.
+
+\input{skeleton/appendicies}
+
+\input{front/biography}
+
+\end{document}
